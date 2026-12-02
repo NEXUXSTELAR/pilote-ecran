@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+# routines enregistrées : elles contiennent vos fenêtres, dossiers et saisies
+routines/*.json
+!routines/exemple-parametres-affichage.json
+# fichiers d'identifiants à importer : ne JAMAIS les versionner
+*comptes*.txt
+*secrets*.txt
+*.wsb

@@ -1,0 +1,10 @@
+{
+ "nom": "exemple-parametres-affichage",
+ "description": "Exemple : ouvrir les Paramètres Windows sur la page Affichage et lire la mise à l'échelle",
+ "cree": "exemple",
+ "etapes": [
+  "lancer ms-settings:display --attendre Paramètres",
+  "attendre-stable --timeout 8",
+  "trouver-texte \"Échelle\" --fenetre Paramètres"
+ ]
+}
